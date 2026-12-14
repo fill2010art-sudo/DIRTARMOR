@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DIRT ARMOR — Графика для эндуро 500 мкм</title>
+<style>
+:root { --bg:#0e0e11; --card:#18181d; --inp:#222228; --acc:#ff4500; --txt:#fff; --mut:#9ca3af; --brd:#2a2a32; }
+* { box-sizing:border-box; margin:0; padding:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; }
+body { background:var(--bg); color:var(--txt); line-height:1.5; }
+a { color:inherit; text-decoration:none; }
+header { display:flex; justify-content:space-between; align-items:center; padding:15px 5%; background:rgba(14,14,17,.95); border-bottom:1px solid var(--brd); position:sticky; top:0; z-index:10; }
+.logo { font-size:20px; font-weight:900; display:flex; align-items:center; gap:8px; }
+.logo span { background:var(--acc); padding:2px 7px; border-radius:4px; }
+.tg-btn { border:1px solid var(--acc); color:var(--acc); padding:6px 12px; border-radius:6px; font-weight:700; font-size:13px; }
+.hero { padding:40px 5%; border-bottom:1px solid var(--brd); display:grid; gap:25px; }
+.badge { display:inline-block; background:rgba(255,69,0,.15); color:var(--acc); padding:5px 10px; border-radius:4px; font-size:11px; font-weight:700; margin-bottom:12px; }
+h1 { font-size:30px; line-height:1.15; font-weight:900; margin-bottom:12px; text-transform:uppercase; }
+.hero p { color:var(--mut); font-size:15px; margin-bottom:20px; }
+.btn { background:var(--acc); color:#fff; padding:13px 22px; border-radius:6px; font-weight:700; border:none; cursor:pointer; font-size:15px; display:inline-block; text-align:center; }
+.btn-out { border:1px solid var(--brd); padding:13px 22px; border-radius:6px; font-weight:700; font-size:15px; display:inline-block; margin-left:8px; }
+.box { background:var(--card); border:1px solid var(--brd); border-radius:12px; padding:20px; }
+.stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; padding:20px 5%; background:var(--card); border-bottom:1px solid var(--brd); text-align:center; }
+.stats h3 { color:var(--acc); font-size:20px; font-weight:900; }
+.stats p { color:var(--mut); font-size:12px; }
+.sec { padding:40px 5%; }
+.sec-title { font-size:22px; font-weight:800; margin-bottom:20px; text-transform:uppercase; }
+.swatches { display:flex; gap:10px; margin:8px 0 15px; }
+.sw { width:34px; height:34px; border-radius:6px; border:2px solid transparent; cursor:pointer; }
+.sw.act { border-color:#fff; transform:scale(1.08); }
+label { display:block; font-size:13px; color:var(--mut); margin-bottom:6px; }
+.fld { width:100%; padding:11px; background:var(--inp); border:1px solid var(--brd); border-radius:6px; color:#fff; font-size:15px; margin-bottom:14px; }
+.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:18px; }
+.card { background:var(--card); border:1px solid var(--brd); border-radius:10px; overflow:hidden; }
+.card-top { height:140px; background:#121216; display:flex; align-items:center; justify-content:center; border-bottom:1px solid var(--brd); }
+.card-body { padding:16px; }
+.tag { color:var(--acc); font-size:11px; font-weight:700; margin-bottom:4px; }
+.price-row { display:flex; justify-content:space-between; align-items:center; margin-top:14px; }
+.price { font-size:19px; font-weight:800; }
+.msg { display:none; margin-top:15px; padding:12px; border-radius:6px; font-size:14px; }
+.ok { background:rgba(34,197,94,.15); border:1px solid #22c55e; color:#86efac; }
+.err { background:rgba(239,68,68,.15); border:1px solid #ef4444; color:#fca5a5; }
+footer { padding:35px 5%; border-top:1px solid var(--brd); color:var(--mut); font-size:13px; text-align:center; }
+@media(min-width:768px){ .hero, .const-grid { display:grid; grid-template-columns:1fr 1fr; gap:30px; align-items:center; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="logo"><span>DA</span> DIRT ARMOR</div>
+  <a href="https://t.me/decEmber1l" target="_blank" class="tg-btn">Telegram: @decEmber1l</a>
+</header>
+<section class="hero">
+  <div>
+    <div class="badge">ВИНИЛ 500 МИКРОН • ПРОИЗВОДСТВО ЗА 3 ДНЯ</div>
+    <h1>Бронебойная графика для твоего эндуро</h1>
+    <p>Сверхпрочный винил с усиленным клеем High-Tack. Защищает пластик от падений, веток, камней и мойки керхером.</p>
+    <a href="#catalog" class="btn">Каталог</a>
+    <a href="#constructor" class="btn-out">Конструктор</a>
+  </div>
+  <div class="box" style="text-align:center;">
+    <svg viewBox="0 0 400 200" style="width:100%;max-width:320px;">
+      <path d="M30,160 L90,40 L240,30 L370,110 L330,175 L160,165 Z" fill="#1f1f26" stroke="#ff4500" stroke-width="4"/>
+      <polygon points="90,40 175,35 125,163 48,160" fill="#ff4500"/>
+      <polygon points="190,34 235,30 315,173 250,170" fill="#fff"/>
+      <text x="192" y="122" fill="#0e0e11" font-size="40" font-weight="900">#74</text>
+    </svg>
+    <p style="font-size:12px;margin:8px 0 0;">Лекало защиты радиатора 500 мкм</p>
+  </div>
+</section>
+<section class="stats">
+  <div><h3>500 мкм</h3><p>Толщина пленки</p></div>
+  <div><h3>450+</h3><p>Лекал в базе</p></div>
+  <div><h3>100%</h3><p>Защита пластика</p></div>
+</section>
+<section class="sec" id="constructor">
+  <h2 class="sec-title">Конструктор макета</h2>
+  <div class="box const-grid">
+    <div style="background:#111115;border-radius:8px;padding:15px;text-align:center;margin-bottom:15px;">
+      <svg viewBox="0 0 400 200" style="width:100%;max-width:300px;">
+        <path d="M30,160 L90,40 L240,30 L370,110 L330,175 L160,165 Z" fill="#1c1c22" stroke="#444" stroke-width="3"/>
+        <polygon id="sMain" points="90,40 175,35 125,163 48,160" fill="#ff4500"/>
+        <polygon points="190,34 235,30 315,173 250,170" fill="#fff"/>
+        <text id="pNum" x="192" y="122" fill="#0e0e11" font-size="40" font-weight="900">#74</text>
+        <text id="pBike" x="62" y="146" fill="#fff" font-size="13" font-weight="800">KTM EXC 300</text>
+      </svg>
+    </div>
+    <div id="constControls"></div>
+  </div>
+</section>
+<section class="sec" id="catalog" style="padding-top:0;">
+  <h2 class="sec-title">Популярные комплекты</h2>
+  <div class="grid">
+    <div class="card">
+      <div class="card-top"><svg viewBox="0 0 300 140" style="width:180px;"><path d="M20,120 L70,25 L185,20 L280,80 L250,130 L125,122 Z" fill="#1a1a20" stroke="#ff4500" stroke-width="3"/><polygon points="70,25 140,22 100,121 35,120" fill="#ff4500"/></svg></div>
+      <div class="card-body"><div class="tag">KTM EXC / SX-F</div><h3>RED VENOM FACTORY</h3><div class="price-row"><span class="price">6 990 ₽</span><button class="btn" style="padding:8px 16px;" onclick="selKit('RED VENOM FACTORY')">Заказать</button></div></div>
+    </div>
+    <div class="card">
+      <div class="card-top"><svg viewBox="0 0 300 140" style="width:180px;"><path d="M20,120 L70,25 L185,20 L280,80 L250,130 L125,122 Z" fill="#1a1a20" stroke="#00e5ff" stroke-width="3"/><polygon points="70,25 140,22 100,121 35,120" fill="#00e5ff"/></svg></div>
+      <div class="card-body"><div class="tag">HUSQVARNA TE / FE</div><h3>ELECTRIC SHOCK PRO</h3><div class="price-row"><span class="price">7 490 ₽</span><button class="btn" style="padding:8px 16px;" onclick="selKit('ELECTRIC SHOCK PRO')">Заказать</button></div></div>
+    </div>
+    <div class="card">
+      <div class="card-top"><svg viewBox="0 0 300 140" style="width:180px;"><path d="M20,120 L70,25 L185,20 L280,80 L250,130 L125,122 Z" fill="#1a1a20" stroke="#a3e635" stroke-width="3"/><polygon points="70,25 140,22 100,121 35,120" fill="#a3e635"/></svg></div>
+      <div class="card-body"><div class="tag">GR7 / GR8 / BSE / KAYO</div><h3>CARBON HUNTER 500</h3><div class="price-row"><span class="price">6 200 ₽</span><button class="btn" style="padding:8px 16px;" onclick="selKit('CARBON HUNTER 500')">Заказать</button></div></div>
+    </div>
+  </div>
+</section>
+<section class="sec" id="custom" style="background:var(--card);border-top:1px solid var(--brd);">
+  <div style="max-width:500px;margin:0 auto;">
+    <h2 class="sec-title" style="margin-bottom:8px;">Заявка на графику</h2>
+    <p style="color:var(--mut);font-size:14px;margin-bottom:20px;">Контактный телефон производителя: <a href="https://t.me/decEmber1l" target="_blank" style="color:var(--acc);font-weight:700;">@decEmber1l</a></p>
+    <div id="orderBox"></div>
+    <div id="fStat" class="msg"></div>
+  </div>
+</section>
+<footer>
+  <p style="margin-bottom:8px;">Контактный телефон производителя: <a href="https://t.me/decEmber1l" target="_blank" style="color:var(--acc);font-weight:700;">@decEmber1l (Telegram)</a></p>
+  <p>© 2026 DIRT ARMOR GRAPHICS • Доставка СДЭК и Почтой РФ</p>
+</footer>
+<script>
+const TOKEN = '9133052917:AAHCta8bLDU82HqFs0fkXaTMDBx3g7G7cCA';
+const CHAT = '8395474490';
+let colName = 'Оранжевый';
+
+function mk(tag, props, parent) {
+  const el = document.createElement(tag);
+  Object.assign(el, props);
+  if (parent) parent.appendChild(el);
+  return el;
+}
+
+const cc = document.getElementById('constControls');
+mk('label', {textContent: 'Цвет графики:'}, cc);
+const swBox = mk('div', {className: 'swatches'}, cc);
+[['#ff4500','Оранжевый'],['#00e5ff','Голубой'],['#a3e635','Лайм'],['#facc15','Желтый'],['#e11d48','Красный']].forEach(([hex, name], i) => {
+  const s = mk('div', {className: i===0 ? 'sw act' : 'sw'}, swBox);
+  s.style.background = hex;
+  s.onclick = () => {
+    colName = name;
+    document.getElementById('sMain').setAttribute('fill', hex);
+    document.querySelectorAll('.sw').forEach(x => x.classList.remove('act'));
+    s.classList.add('act');
+  };
+});
+
+mk('label', {textContent: 'Стартовый номер:'}, cc);
+const nInp = mk('input', {className: 'fld', value: '#74', maxLength: 5}, cc);
+nInp.oninput = () => { document.getElementById('pNum').textContent = nInp.value || '#74'; };
+
+mk('label', {textContent: 'Мотоцикл:'}, cc);
+const bSel = mk('select', {className: 'fld'}, cc);
+['KTM EXC 300','HUSQVARNA TE','GASGAS EC 300','GR8 F300L','BSE / KAYO'].forEach(m => mk('option', {value: m, textContent: m}, bSel));
+bSel.onchange = () => { document.getElementById('pBike').textContent = bSel.value; };
+
+const toBtn = mk('button', {className: 'btn', textContent: 'Оформить этот макет'}, cc);
+toBtn.style.width = '100%';
+toBtn.onclick = () => {
+  bMod.value = bSel.value;
+  wInp.value = 'Конструктор: цвет ' + colName + ', номер ' + nInp.value;
+  document.getElementById('custom').scrollIntoView({behavior:'smooth'});
+};
+
+const ob = document.getElementById('orderBox');
+mk('label', {textContent: 'Ваше имя *'}, ob);
+const cName = mk('input', {className: 'fld', placeholder: 'Алексей'}, ob);
+mk('label', {textContent: 'Ваш Telegram или телефон *'}, ob);
+const cCont = mk('input', {className: 'fld', placeholder: '@username или +7...'}, ob);
+mk('label', {textContent: 'Модель и год мотоцикла *'}, ob);
+const bMod = mk('input', {className: 'fld', placeholder: 'KTM EXC 300 2024'}, ob);
+mk('label', {textContent: 'Пожелания по дизайну'}, ob);
+const wInp = mk('textarea', {className: 'fld', rows: 3, placeholder: 'Глянец/мат, номер...'}, ob);
+
+const sBtn = mk('button', {className: 'btn', textContent: 'Сформировать заявку'}, ob);
+sBtn.style.width = '100%';
+
+function selKit(k) {
+  wInp.value = 'Комплект: ' + k + '. ';
+  document.getElementById('custom').scrollIntoView({behavior:'smooth'});
+}
+
+sBtn.onclick = async () => {
+  const st = document.getElementById('fStat');
+  if (!cName.value.trim() || !cCont.value.trim() || !bMod.value.trim()) {
+    st.className = 'msg err';
+    st.textContent = '⚠️ Заполните Имя, Контакт и Модель мотоцикла.';
+    st.style.display = 'block';
+    return;
+  }
+  const txt = '🔥 Новая заявка (DIRT ARMOR)\n\n👤 Имя: ' + cName.value.trim() + '\n📱 Контакт: ' + cCont.value.trim() + '\n🏍 Байк: ' + bMod.value.trim() + '\n🎨 Пожелания: ' + (wInp.value.trim() || '-');
+  sBtn.disabled = true; sBtn.textContent = 'Отправка...';
+  try {
+    const r = await fetch('https://api.telegram.org/bot' + TOKEN + '/sendMessage', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({chat_id: CHAT, text: txt})
+    });
+    const d = await r.json();
+    if (d.ok) {
+      st.className = 'msg ok';
+      st.textContent = '✅ Заявка отправлена! Производитель (@decEmber1l) получил ваше сообщение.';
+      st.style.display = 'block';
+      cName.value = ''; cCont.value = ''; bMod.value = ''; wInp.value = '';
+    } else { throw new Error(); }
+  } catch (e) {
+    st.className = 'msg err';
+    st.textContent = '⚠️ Ошибка отправки. Напишите напрямую в Telegram: @decEmber1l';
+    st.style.display = 'block';
+  } finally {
+    sBtn.disabled = false; sBtn.textContent = 'Сформировать заявку';
+  }
+};
+</script>
+</body>
+</html>
